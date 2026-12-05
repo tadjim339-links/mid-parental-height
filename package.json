@@ -1,0 +1,1 @@
+{ "name": "mid-parental-height", "version": "1.0.0", "description": "Mid-parental (Tanner target) adult height estimate from both parents' heights.", "main": "index.js", "scripts": { "test": "node --test" }, "license": "MIT", "homepage": "https://heightpredictorcalculator.com/height-prediction-formulas-explained/" }
